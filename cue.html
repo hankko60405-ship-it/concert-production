@@ -6,7 +6,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>CUE 疊加・松怡廳</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="site.css">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -21,14 +21,11 @@ img{max-width:100%}
 </head>
 <body>
 <div id="root">
-<div class="ticker" id="ticker"><div class="tk-view"><div class="tk-track"><span class="tk-g"><span class="tk-i">專注過程</span><span class="tk-i">從一張椅子、一個譜架，到演出落幕</span><span class="tk-i">一個窗口，資訊不落差</span><span class="tk-i">每一筆場館資料都有來源</span><span class="tk-i">先試放，再定案</span><span class="tk-i">[聯絡信箱]</span><span class="tk-i">LINE・Instagram：[帳號]</span></span><span class="tk-g" aria-hidden="true"><span class="tk-i">專注過程</span><span class="tk-i">從一張椅子、一個譜架，到演出落幕</span><span class="tk-i">一個窗口，資訊不落差</span><span class="tk-i">每一筆場館資料都有來源</span><span class="tk-i">先試放，再定案</span><span class="tk-i">[聯絡信箱]</span><span class="tk-i">LINE・Instagram：[帳號]</span></span></div></div><button type="button" class="tk-pause" aria-pressed="false" aria-label="暫停字帶">暫停</button></div>
-<header class="top band"><a class="brand" href="index.html">[公司名稱]</a><nav><a class="back" href="index.html">← 問題總覽</a><button type="button" class="toggle" id="toggle" aria-pressed="false">暫停動態</button></nav></header>
+<header class="top band"><a class="brand" href="index.html">[公司名稱]</a><nav><a class="back" href="index.html">← 問題總覽</a></nav></header>
 <section class="phero band"><div class="inner">
-<div class="eyebrow set"><b>08</b>CUE 疊加</div>
-<h1 class="ph1 in-l"><span class="hl">演出當天，誰在哪裡、做什麼？</span></h1>
-<p class="lead set" style="animation-delay:300ms">點右側任一個 CUE，看<b>燈光、門</b>和每個人的位置怎麼變。範例是 2026.05.31 客席合唱團在松怡廳的演出流程。</p>
-</div><div class="ghost" aria-hidden="true">08</div></section>
-<div class="wavewrap" aria-hidden="true"><svg class="wave" width="2400" height="36"><defs><pattern id="sc" width="48" height="36" patternUnits="userSpaceOnUse"><path d="M0 18 q12 -14 24 0 t24 0" fill="none" stroke="#EC5A9B" stroke-width="4"/></pattern></defs><rect width="2400" height="36" fill="url(#sc)"/></svg></div>
+<h1 class="ph1"><span class="hl">演出當天，誰在哪裡、做什麼？</span></h1>
+<p class="lead">點右側任一個 CUE，看<b>燈光、門</b>和每個人的位置怎麼變。範例是 2026.05.31 客席合唱團在松怡廳的演出流程。</p>
+</div></section>
 <section class="board-sec band"><div class="inner">
 <div class="board" data-w="1600" data-h="980"><div class="board-scale" style="position:relative;overflow:hidden"><div class="board-inner" style="position:absolute;left:0;top:0">
 
@@ -73,8 +70,7 @@ img{max-width:100%}
 <div id="tw-people" style="display:contents"></div>
 
 <div style="position: absolute; left: 64px; top: 48px; display: flex; flex-direction: column; gap: 6px">
-<div style="font-size: 13px; letter-spacing: 0.14em; color: #4A4844">L2 MASSING ・ 量體模型 ＋ 演出疊加</div>
-<h1 style="margin: 0; font-size: 38px; font-weight: 900">松怡廳・2026.05.31 客席合唱團</h1>
+<h1 style="margin: 0; font-size: 38px; font-weight: 700">松怡廳・2026.05.31 客席合唱團</h1>
 </div>
 <div style="position: absolute; left: 64px; top: 830px; width: 560px; display: flex; flex-direction: column; gap: 8px; font-size: 13px; line-height: 1.6; color: #2A2927">
 <div style="display: flex; gap: 18px; flex-wrap: wrap">
@@ -87,7 +83,7 @@ img{max-width:100%}
 </div>
 
 <div style="position: absolute; left: 1120px; top: 48px; width: 416px; display: flex; flex-direction: column; gap: 14px">
-<div style="font-size: 13px; letter-spacing: 0.14em; color: #4A4844">CUE TIMELINE ・ 點選切換</div>
+<div style="font-size: 13px; color: #4A4844">點選切換 CUE</div>
 <div style="display: flex; flex-direction: column; gap: 4px">
 <div id="tw-cues" style="display:contents"></div>
 </div>
@@ -99,7 +95,7 @@ img{max-width:100%}
 </div>
 <div style="display: flex; gap: 10px">
 <button type="button" id="tw-prev" style="flex: 1; height: 44px; border: 0; background: none; box-shadow: none; text-decoration: underline; text-decoration-color: #EC5A9B; text-decoration-thickness: 3px; text-underline-offset: 6px; font: inherit; font-size: 15px; cursor: pointer; color: #1E1D1B">上一個 CUE</button>
-<button type="button" id="tw-next" style="flex: 1; height: 44px; border: 0; background: linear-gradient(#EC5A9B,#EC5A9B) no-repeat center 78%/70% .35em; box-shadow: none; font-weight: 900; font: inherit; font-size: 15px; cursor: pointer; color: #1E1D1B">下一個 CUE</button>
+<button type="button" id="tw-next" style="flex: 1; height: 44px; border: 0; background: linear-gradient(#EC5A9B,#EC5A9B) no-repeat center 78%/70% .35em; box-shadow: none; font-weight: 700; font: inherit; font-size: 15px; cursor: pointer; color: #1E1D1B">下一個 CUE</button>
 </div>
 </div>
 
@@ -109,8 +105,7 @@ img{max-width:100%}
 <p class="board-note">舞台高度、觀眾席坡度與左側門位置為示意，待實地勘查確認。對外版本會把人名換成職稱。</p>
 </div></section>
 <section class="rel band"><div class="inner"><h2>接著你可能想問</h2><a href="seats.html"><span class="n">07</span><span class="t">樂手要坐哪裡？</span><span class="ar">→</span></a><a href="pricing.html"><span class="n">06</span><span class="t">要準備多久、花多少錢？</span><span class="ar">→</span></a></div></section>
-<div class="pixels" data-pixels aria-hidden="true"></div>
-<footer class="foot band"><div class="inner" style="display:contents"><span>資料來源見各頁說明</span><span>v0.3 原型・右上角可暫停動態</span></div></footer>
+<footer class="foot band"><div class="inner" style="display:contents"><span>資料來源見各頁說明</span><span>v0.3 原型</span></div></footer>
 </div>
 <script src="site.js"></script>
 <script>
@@ -160,7 +155,7 @@ function render(){
   var ch='';
   CUES.forEach(function(q,k){
     var on=k===i;
-    ch+='<button type="button" data-i="'+k+'" aria-pressed="'+on+'" style="display:flex;align-items:center;min-height:36px;padding:0 14px;border:0;text-align:left;font:inherit;font-size:14px;cursor:pointer;'+(on?'background:linear-gradient(#EC5A9B,#EC5A9B) no-repeat 14px 80%/calc(100% - 28px) .35em;color:#1E1D1B;font-weight:900;':'background:none;color:#5A5853;')+'"><span style="width:74px;flex:none;font-weight:500">'+esc(q.t)+'</span><span>'+esc(q.n)+'</span></button>';
+    ch+='<button type="button" data-i="'+k+'" aria-pressed="'+on+'" style="display:flex;align-items:center;min-height:36px;padding:0 14px;border:0;text-align:left;font:inherit;font-size:14px;cursor:pointer;'+(on?'background:linear-gradient(#EC5A9B,#EC5A9B) no-repeat 14px 80%/calc(100% - 28px) .35em;color:#1E1D1B;font-weight:700;':'background:none;color:#5A5853;')+'"><span style="width:74px;flex:none;font-weight:500">'+esc(q.t)+'</span><span>'+esc(q.n)+'</span></button>';
   });
   document.getElementById('tw-cues').innerHTML=ch;
   document.getElementById('tw-title').textContent=c.t+'　'+c.n;
@@ -174,6 +169,5 @@ document.getElementById('tw-next').addEventListener('click',function(){go(i+1);}
 render();
 })();
 </script>
-<script>(function(){var t=document.getElementById('ticker');if(!t)return;var b=t.querySelector('.tk-pause');b.addEventListener('click',function(){var p=t.classList.toggle('paused');b.setAttribute('aria-pressed',p);b.textContent=p?'播放':'暫停';});})();</script>
 </body>
 </html>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<meta charset="utf-8">
 <title>音樂會舞台監製與資訊包｜台北樂團・合唱團・學校音樂會｜專注過程</title>
 <meta name="description" content="為台北的樂團、合唱團與學校音樂會提供舞台監製與資訊包：座位表、CUE 表、時段分工表與場館資料，從排練到演出落幕都有人負責。">
 <link rel="canonical" href="https://hankko60405-ship-it.github.io/concert-production/">
@@ -14,7 +15,7 @@
 <meta property="og:locale" content="zh_TW">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <style>
 /* Layout: one fixed screen — nav + big title on top; 10 live 16:9 page previews that morph between a helix, rows and a ring; a floating viewer opens one at full size.
    Single deliberate light world; colors set explicitly. */
@@ -32,31 +33,18 @@ html,body{background:var(--paper);height:100%;overflow:hidden}
 body{color:var(--ink);font-family:var(--font)}
 a{color:inherit}
 
-.ticker{position:relative;z-index:20;display:flex;align-items:center;height:34px;background:#1E1D1B;color:#F8F6F2;font-size:12px;letter-spacing:.08em;overflow:hidden}
-.tk-view{flex:1;min-width:0;overflow:hidden}
-.tk-track{display:flex;width:max-content;white-space:nowrap}
-.tk-g{display:flex}
-.tk-i{padding:0 3.2em}
-.tk-pause{flex:none;height:34px;padding:0 max(14px, env(safe-area-inset-right, 0px)) 0 14px;border:0;background:#1E1D1B;color:#C6C2BB;font:inherit;font-size:12px;cursor:pointer;box-shadow:-12px 0 12px #1E1D1B}
-.tk-pause:focus-visible{outline:2px solid #EC5A9B;outline-offset:-4px}
-@media (prefers-reduced-motion: no-preference){
-.tk-track{animation:tk 48s linear infinite}
-.ticker:hover .tk-track,.ticker:focus-within .tk-track,.ticker.paused .tk-track{animation-play-state:paused}
-}
-@media (prefers-reduced-motion: reduce){.tk-pause{display:none}}
-@keyframes tk{to{transform:translateX(-50%)}}
 
-.frame{position:relative;height:calc(100% - 34px);display:flex;flex-direction:column;padding-left:var(--gl);padding-right:var(--gr);padding-block:clamp(12px,2vw,24px) 12px}
+.frame{position:relative;height:100%;display:flex;flex-direction:column;padding-left:var(--gl);padding-right:var(--gr);padding-block:clamp(12px,2vw,24px) 12px}
 .topnav{display:flex;align-items:center;flex-wrap:wrap;gap:4px 22px;font-size:14px;position:relative;z-index:5}
-.brandname{font-weight:900;font-size:15px;letter-spacing:.04em}
+.brandname{font-weight:700;font-size:15px;letter-spacing:.04em}
 .lk{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0;border:0;background:none;font:inherit;font-size:14px;color:var(--ink);cursor:pointer;text-decoration:none;
   background-image:linear-gradient(var(--pink),var(--pink));background-repeat:no-repeat;background-position:0 78%;background-size:100% 1px;transition:background-size 250ms var(--ease)}
-.lk[aria-pressed="true"],.lk.strong{font-weight:900;background-size:100% .4em}
+.lk[aria-pressed="true"],.lk.strong{font-weight:700;background-size:100% .4em}
 .lk sup{font-size:9px;color:var(--muted)}
 .lk:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
 .head{margin-top:clamp(10px,2vw,22px);position:relative;z-index:5;pointer-events:none}
-.head h1{margin:0;font-size:clamp(28px,3.6vw,54px);font-weight:900;line-height:1.15;text-wrap:balance;max-width:16em}
-.head h1 span{background:linear-gradient(var(--pink),var(--pink)) no-repeat 0 88%/100% .38em;padding:0 .06em}
+.head h1{margin:0;font-size:clamp(28px,3.6vw,54px);font-weight:700;line-height:1.15;text-wrap:balance;max-width:16em}
+.head h1 span{background:linear-gradient(var(--pink),var(--pink)) no-repeat 0 96%/100% .14em}
 .head p{margin:8px 0 0;font-size:15px;color:var(--muted);max-width:36em;line-height:1.7}
 
 .stage{position:relative;flex:1;min-height:0;perspective:1400px;overflow:hidden;cursor:grab;touch-action:pan-y;margin-inline:calc(-1 * var(--gl)) calc(-1 * var(--gr))}
@@ -72,7 +60,7 @@ a{color:inherit}
 .panel:hover .tag,.panel:focus-visible .tag{opacity:1}
 .panel.pending{background:rgba(255,255,255,.7)}
 .panel.pending .screen{display:flex;align-items:center;justify-content:center}
-.soon{font-size:calc(var(--bw) * .06);font-weight:900;color:var(--muted);text-align:center;line-height:1.4;padding:0 8%}
+.soon{font-size:calc(var(--bw) * .06);font-weight:700;color:var(--muted);text-align:center;line-height:1.4;padding:0 8%}
 
 @media (prefers-reduced-motion: no-preference){
   .m-ring .spin{animation:spinZ 70s linear infinite}
@@ -85,12 +73,12 @@ a{color:inherit}
 .viewer{position:absolute;inset:0;z-index:60;display:none;background:rgba(247,246,243,.96);cursor:zoom-out}
 .viewer.on{display:block}
 .vbar{position:absolute;left:var(--gl);right:var(--gr);top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;cursor:default}
-.vbar .ttl{font-size:clamp(14px,1.4vw,18px);font-weight:900}
+.vbar .ttl{font-size:clamp(14px,1.4vw,18px);font-weight:700}
 .vbar .ttl b{color:var(--pink-deep);margin-right:8px}
 .vbar .acts{display:flex;gap:16px;flex-wrap:wrap}
 .vbox{position:absolute;left:50%;top:calc(50% + 22px);transform:translate(-50%,-50%);width:min(94%, calc((100% - 120px) * 16 / 9));aspect-ratio:16/9;max-height:calc(100% - 70px);background:#F7F6F3;box-shadow:0 30px 80px -30px rgba(30,29,27,.45);cursor:default;overflow:hidden}
 .vbox iframe{width:100%;height:100%;border:0;display:block}
-.vsoon{height:100%;display:flex;align-items:center;justify-content:center;font-size:clamp(18px,2.4vw,32px);font-weight:900;color:var(--muted)}
+.vsoon{height:100%;display:flex;align-items:center;justify-content:center;font-size:clamp(18px,2.4vw,32px);font-weight:700;color:var(--muted)}
 @media (prefers-reduced-motion: no-preference){.viewer.on .vbox{animation:pop 420ms var(--ease) both}}
 @keyframes pop{from{opacity:0;transform:translate(-50%,-46%) scale(.94)}}
 
@@ -99,17 +87,17 @@ a{color:inherit}
 .view-index .stage{display:none}
 .index ol{list-style:none;margin:0;padding:0}
 .index li a,.index li div{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
-.index .n{width:2.2em;font-size:18px;font-weight:900;color:var(--pink-deep);font-variant-numeric:tabular-nums}
-.index .t{flex:1 1 260px;font-size:clamp(16px,1.6vw,20px);font-weight:900}
+.index .n{width:2.2em;font-size:18px;font-weight:700;color:var(--pink-deep);font-variant-numeric:tabular-nums}
+.index .t{flex:1 1 260px;font-size:clamp(16px,1.6vw,20px);font-weight:700}
 .index .h{flex:1 1 200px;font-size:13px;color:var(--muted)}
-.index li div{opacity:.5}
+.index li div,.index li div *{color:#6B6862}
 
 .controls{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 24px;margin-top:8px;font-size:14px;position:relative;z-index:5}
 .group{display:flex;align-items:center;flex-wrap:wrap;gap:4px 18px}
 .contact{font-size:12px;color:var(--muted)}
 .faq{padding:28px 0 40px;max-width:44em}
-.faq h2{margin:0 0 6px;font-size:14px;letter-spacing:.3em;font-weight:900;color:var(--pink-deep)}
-.faq h3{margin:22px 0 6px;font-size:clamp(17px,1.6vw,20px);font-weight:900}
+.faq h2{margin:0;font-size:clamp(20px,2vw,26px);font-weight:700}
+.faq h3{margin:22px 0 6px;font-size:clamp(17px,1.6vw,20px);font-weight:700}
 .faq p{margin:0;font-size:15px;line-height:1.75;color:var(--ink)}
 .faq .lk{font-weight:700;white-space:nowrap}
 @media (hover:hover) and (pointer:fine){.lk:hover{background-size:100% .4em}}
@@ -129,12 +117,11 @@ a{color:inherit}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "你們做什麼？", "acceptedAnswer": {"@type": "Answer", "text": "為台北的樂團、合唱團與學校音樂會做舞台監製與資訊包：座位表、CUE 表、時段分工表與場館資料。所有溝通經過同一個窗口，每次變更標版本號。"}}, {"@type": "Question", "name": "一場要多少錢？", "acceptedAnswer": {"@type": "Answer", "text": "基本・資訊包方案每場 19,800 元（首發價，限前 3 團；正價 24,000 元）。標準與加值方案依編制與場地報價。"}}, {"@type": "Question", "name": "最晚什麼時候要找你們？", "acceptedAnswer": {"@type": "Answer", "text": "基本方案最晚演出前 6 週；標準方案建議演出前 2–3 個月；加值方案建議演出前 3 個月。"}}, {"@type": "Question", "name": "台北有哪些場地可以辦？", "acceptedAnswer": {"@type": "Answer", "text": "目前整理了台北 25 處：10 處專業場館、9 處學校、6 處戶外與園區，每一筆都標明來源與核實狀態。"}}]}</script>
 </head>
 <body>
-<div class="ticker" id="ticker"><div class="tk-view"><div class="tk-track"><span class="tk-g"><span class="tk-i">專注過程</span><span class="tk-i">從一張椅子、一個譜架，到演出落幕</span><span class="tk-i">一個窗口，資訊不落差</span><span class="tk-i">每一筆場館資料都有來源</span><span class="tk-i">先試放，再定案</span><span class="tk-i">[聯絡信箱]</span><span class="tk-i">LINE・Instagram：[帳號]</span></span><span class="tk-g" aria-hidden="true"><span class="tk-i">專注過程</span><span class="tk-i">從一張椅子、一個譜架，到演出落幕</span><span class="tk-i">一個窗口，資訊不落差</span><span class="tk-i">每一筆場館資料都有來源</span><span class="tk-i">先試放，再定案</span><span class="tk-i">[聯絡信箱]</span><span class="tk-i">LINE・Instagram：[帳號]</span></span></div></div><button type="button" class="tk-pause" aria-pressed="false" aria-label="暫停字帶">暫停</button></div>
 <div class="frame" id="frame">
   <nav class="topnav" aria-label="主選單"><span class="brandname">[公司名稱] ・ 專注過程</span><a class="lk" href="about.html">我們是誰</a><a class="lk" href="process.html">工作方法</a><a class="lk" href="pricing.html">方案</a></nav>
 
   <div class="head">
-    <h1><span>好的演出，來自看不見的過程。</span></h1>
+    <h1>好的演出，來自<span>看不見的過程</span></h1>
     <p>我們為台北的樂團、合唱團與學校，做音樂會的舞台監製與資訊包。下面是 11 個最常被問的問題，每一張都是實際的頁面，點一下就能看。</p>
   </div>
 
@@ -309,6 +296,5 @@ document.getElementById('v-index').addEventListener('click',function(){view('ind
 build();
 })();
 </script>
-<script>(function(){var t=document.getElementById('ticker');if(!t)return;var b=t.querySelector('.tk-pause');b.addEventListener('click',function(){var p=t.classList.toggle('paused');b.setAttribute('aria-pressed',p);b.textContent=p?'播放':'暫停';});})();</script>
 </body>
 </html>

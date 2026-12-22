@@ -7,7 +7,7 @@
 <title>我們的工作方法・從模糊的需求到順利落幕</title>
 <meta name="description" content="音樂會製作的五個階段：探索、定義、設計、試放與修正、執行與結案。每個階段都有明確的時間、交付物與需要你核准的地方。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="site.css">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -15,51 +15,48 @@ html,body{margin:0}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 .flowwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:8px;padding-bottom:6px}
 .flow{display:block;width:100%;min-width:900px;height:auto;font-family:var(--font)}
-.flow .st{font-size:22px;font-weight:900;letter-spacing:.12em;fill:#1E1D1B}
-.flow .st .en,.flow .pe{font-size:12px;font-weight:700;letter-spacing:.14em;fill:#5A5853}
-.flow .pz{font-size:20px;font-weight:900;fill:#1E1D1B}
+.flow .st{font-size:22px;font-weight:700;letter-spacing:.12em;fill:#1E1D1B}
+.flow .pz{font-size:20px;font-weight:700;fill:#1E1D1B}
 .flow .ph:hover .pz,.flow .ph:focus .pz{fill:#C23E7D}
 .flow .ph:focus{outline:none}
 .flow .ph:focus-visible text{text-decoration:underline}
 .flow .lt{font-size:17px;font-weight:700;fill:#1E1D1B}
-.flow .gt{font-size:13px;font-weight:900;fill:#C23E7D}
+.flow .gt{font-size:13px;font-weight:700;fill:#C23E7D}
 .flow .tm{font-size:13px;font-weight:700;fill:#4A4844}
 .flow .note{font-size:12px;fill:#5A5853}
-.flow .ct{font-size:16px;font-weight:900;fill:#F9D7E7}
+.flow .ct{font-size:16px;font-weight:700;fill:#F9D7E7}
 .flow .ct2{font-size:12px;font-weight:700;fill:#F9D7E7}
 .swipe{display:none;margin:6px 0 0;font-size:12px;color:#4A4844}
 @media (prefers-reduced-motion: no-preference){
-  .flow .reveal{animation:reveal 1600ms cubic-bezier(.16,1,.3,1) 200ms both}
-  .flow .gate{animation:pop 380ms cubic-bezier(.34,1.4,.64,1) var(--d) both;transform-box:fill-box;transform-origin:center}
+  .flow .reveal{animation:reveal 700ms cubic-bezier(.16,1,.3,1) both}
 }
 @keyframes reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
-@keyframes pop{from{opacity:0;transform:scale(.3)}}
 
-.sech{margin:40px 0 10px;font-size:14px;letter-spacing:.3em;font-weight:900;color:var(--pink-deep)}
+.sech{margin:48px 0 16px;font-size:clamp(20px,2vw,26px);font-weight:700}
 .principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin:0}
-.principles div{padding-top:12px;border-top:3px solid var(--pink)}
-.principles h3{margin:0 0 6px;font-size:18px;font-weight:900}
+.principles div{padding-top:12px;border-top:1px solid var(--ink)}
+.principles h3{margin:0 0 6px;font-size:18px;font-weight:700}
 .principles p{margin:0;font-size:14px;line-height:1.75;color:#3A3835}
 
 .phases{margin-top:56px}
-.phases > h2,.cta h2{margin:0 0 6px;font-size:14px;letter-spacing:.3em;font-weight:900;color:var(--pink-deep)}
+.phases > h2,.cta h2{margin:0 0 16px;font-size:clamp(20px,2vw,26px);font-weight:700}
 .phase{display:grid;grid-template-columns:clamp(56px,7vw,96px) minmax(0,1fr);gap:0 20px;padding:26px 0;border-top:2px solid var(--ink);scroll-margin-top:24px}
-.phase:target{background:linear-gradient(90deg,#F9D7E7,transparent 60%)}
-.phn{font-size:clamp(40px,5vw,64px);font-weight:900;line-height:.9;color:transparent;-webkit-text-stroke:2px var(--cyan)}
-.phb h3{margin:0;font-size:clamp(24px,2.6vw,32px);font-weight:900}
-.phb h3 span{margin-left:12px;font-size:13px;letter-spacing:.16em;color:#5A5853;font-weight:700}
+.phase:target{background:#FBE9F1}
+.phn{font-size:clamp(24px,2.6vw,32px);font-weight:700;line-height:1.3;color:var(--pink-deep);font-variant-numeric:tabular-nums}
+.phb h3{margin:0;font-size:clamp(24px,2.6vw,32px);font-weight:700;line-height:1.3}
+
 .meta{margin:6px 0 14px;font-size:14px;color:#3A3835}
-.meta b{background:linear-gradient(var(--pink),var(--pink)) no-repeat 0 85% / 100% .4em}
+.meta b{background:linear-gradient(var(--pink),var(--pink)) no-repeat 0 96% / 100% .14em}
 .cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px 36px}
-.cols h4{margin:0 0 6px;font-size:13px;letter-spacing:.2em;color:var(--pink-deep);font-weight:900}
+.cols h4{margin:0 0 6px;font-size:14px;color:var(--pink-deep);font-weight:700}
 .cols h4 + p{margin:0 0 16px}
 .cols ul{margin:0;padding-left:1.2em;font-size:15px;line-height:1.8}
 .cols p{font-size:15px;line-height:1.7}
 .plannote{margin:16px 0 0;font-size:13px;color:#4A4844;line-height:1.7}
 
-.cta{margin-top:56px;padding-top:16px;border-top:3px solid var(--ink)}
-.cta p{margin:0 0 10px;font-size:clamp(20px,2.4vw,28px);font-weight:900;line-height:1.5}
-.cta a{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:900;color:var(--ink);text-decoration:none;
+.cta{margin-top:56px;padding-top:16px;border-top:2px solid var(--ink)}
+.cta p{margin:0 0 8px;font-size:16px;line-height:1.8}
+.cta a{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:700;color:var(--ink);text-decoration:none;
   background:linear-gradient(var(--pink),var(--pink)) no-repeat 0 78% / 100% .4em}
 .cta a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
 
@@ -72,13 +69,11 @@ html,body{margin:0}
 </head>
 <body>
 <div id="root">
-<div class="ticker" id="ticker"><div class="tk-view"><div class="tk-track"><span class="tk-g"><span class="tk-i">專注過程</span><span class="tk-i">從一張椅子、一個譜架，到演出落幕</span><span class="tk-i">一個窗口，資訊不落差</span><span class="tk-i">每一筆場館資料都有來源</span><span class="tk-i">先試放，再定案</span><span class="tk-i">[聯絡信箱]</span><span class="tk-i">LINE・Instagram：[帳號]</span></span><span class="tk-g" aria-hidden="true"><span class="tk-i">專注過程</span><span class="tk-i">從一張椅子、一個譜架，到演出落幕</span><span class="tk-i">一個窗口，資訊不落差</span><span class="tk-i">每一筆場館資料都有來源</span><span class="tk-i">先試放，再定案</span><span class="tk-i">[聯絡信箱]</span><span class="tk-i">LINE・Instagram：[帳號]</span></span></div></div><button type="button" class="tk-pause" aria-pressed="false" aria-label="暫停字帶">暫停</button></div>
-<header class="top band"><a class="brand" href="index.html">[公司名稱]</a><nav><a class="back" href="index.html">← 問題總覽</a><button type="button" class="toggle" id="toggle" aria-pressed="false">暫停動態</button></nav></header>
+<header class="top band"><a class="brand" href="index.html">[公司名稱]</a><nav><a class="back" href="index.html">← 問題總覽</a></nav></header>
 <section class="phero band"><div class="inner">
-<div class="eyebrow set"><b>方法</b>我們怎麼工作</div>
-<h1 class="ph1 in-l"><span class="hl">從模糊的需求，到順利落幕。</span></h1>
-<p class="lead set" style="animation-delay:300ms">我們用設計業常用的<b>雙鑽石流程</b>做音樂會：先把問題問對，再把答案做對。五個階段，每一步都有時間、交付物，和需要你點頭的地方。</p>
-</div><div class="ghost" aria-hidden="true">◇◇</div></section>
+<h1 class="ph1"><span class="hl">從模糊的需求，到順利落幕</span></h1>
+<p class="lead">我們用設計業常用的<b>雙鑽石流程</b>做音樂會：先把問題問對，再把答案做對。五個階段，每一步都有時間、交付物，和需要你點頭的地方。</p>
+</div></section>
 
 <section class="band"><div class="inner">
 <div class="flowwrap" tabindex="0" aria-label="工作方法流程圖，可左右捲動">
@@ -86,9 +81,9 @@ html,body{margin:0}
 <title id="flowT">我們的工作方法：從模糊的需求到順利落幕</title>
 <desc id="flowD">兩次先發散再收斂：探索與定義把問題問對，設計與試放把答案做對，最後執行與結案。每個階段對應關卡 G0 到 G6。</desc>
 <defs><linearGradient id="flow" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#FDF3F8"/><stop offset=".42" stop-color="#F9D7E7"/><stop offset=".72" stop-color="#E9E0F1"/><stop offset="1" stop-color="#CDE8F6"/></linearGradient><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1E1D1B"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#127BAA"/></marker></defs>
-<text x="298" y="58" text-anchor="middle" class="st">策略<tspan class="en" dx="10">STRATEGY</tspan></text><rect x="40" y="74" width="515" height="6" fill="#1E1D1B"/>
-<text x="710" y="58" text-anchor="middle" class="st">設計<tspan class="en" dx="10">DESIGN</tspan></text><rect x="565" y="74" width="290" height="6" fill="#1E1D1B"/>
-<text x="1018" y="58" text-anchor="middle" class="st">執行<tspan class="en" dx="10">DELIVERY</tspan></text><rect x="865" y="74" width="305" height="6" fill="#1E1D1B"/>
+<text x="298" y="58" text-anchor="middle" class="st">策略</text><rect x="40" y="74" width="515" height="6" fill="#1E1D1B"/>
+<text x="710" y="58" text-anchor="middle" class="st">設計</text><rect x="565" y="74" width="290" height="6" fill="#1E1D1B"/>
+<text x="1018" y="58" text-anchor="middle" class="st">執行</text><rect x="865" y="74" width="305" height="6" fill="#1E1D1B"/>
 <line x1="200" y1="120" x2="200" y2="520" stroke="#1E1D1B" stroke-opacity=".22" stroke-dasharray="3 5"/>
 <line x1="380" y1="120" x2="380" y2="520" stroke="#1E1D1B" stroke-opacity=".22" stroke-dasharray="3 5"/>
 <line x1="560" y1="120" x2="560" y2="520" stroke="#1E1D1B" stroke-opacity=".22" stroke-dasharray="3 5"/>
@@ -108,11 +103,11 @@ html,body{margin:0}
 <g class="gate" style="--d:1020ms"><circle cx="860" cy="330" r="8" fill="#1E1D1B"/><text x="860" y="314" text-anchor="middle" class="gt">G3</text></g>
 <g class="gate" style="--d:1160ms"><circle cx="930" cy="330" r="8" fill="#1E1D1B"/><text x="930" y="314" text-anchor="middle" class="gt">G4</text></g>
 <g class="gate" style="--d:1300ms"><circle cx="1000" cy="330" r="8" fill="#1E1D1B"/><text x="1000" y="314" text-anchor="middle" class="gt">G5</text></g>
-<a href="#discover" class="ph"><text x="290" y="132" text-anchor="middle"><tspan class="pz">探索</tspan><tspan class="pe" dx="8">Discover</tspan></text></a>
-<a href="#define" class="ph"><text x="470" y="132" text-anchor="middle"><tspan class="pz">定義</tspan><tspan class="pe" dx="8">Define</tspan></text></a>
-<a href="#design" class="ph"><text x="635" y="132" text-anchor="middle"><tspan class="pz">設計</tspan><tspan class="pe" dx="8">Design</tspan></text></a>
-<a href="#prototype" class="ph"><text x="785" y="132" text-anchor="middle"><tspan class="pz">試放</tspan><tspan class="pe" dx="8">Prototype</tspan></text></a>
-<a href="#deliver" class="ph"><text x="960" y="132" text-anchor="middle"><tspan class="pz">執行</tspan><tspan class="pe" dx="8">Deliver</tspan></text></a>
+<a href="#discover" class="ph"><text x="290" y="132" text-anchor="middle"><tspan class="pz">探索</tspan></text></a>
+<a href="#define" class="ph"><text x="470" y="132" text-anchor="middle"><tspan class="pz">定義</tspan></text></a>
+<a href="#design" class="ph"><text x="635" y="132" text-anchor="middle"><tspan class="pz">設計</tspan></text></a>
+<a href="#prototype" class="ph"><text x="785" y="132" text-anchor="middle"><tspan class="pz">試放</tspan></text></a>
+<a href="#deliver" class="ph"><text x="960" y="132" text-anchor="middle"><tspan class="pz">執行</tspan></text></a>
 <text x="200" y="556" text-anchor="middle" class="tm">收到詢問</text>
 <text x="560" y="556" text-anchor="middle" class="tm">演出前 3 個月</text>
 <text x="710" y="556" text-anchor="middle" class="tm">前 2 個月–6 週</text>
@@ -140,7 +135,7 @@ html,body{margin:0}
 
 <section class="phases" aria-labelledby="phH">
 <h2 id="phH">五個階段</h2>
-<article class="phase" id="discover"><div class="phn">01</div><div class="phb"><h3>探索<span>Discover</span></h3><p class="meta"><b>收到詢問 → 演出前 3 個月</b>・關卡 G0 選案</p><div class="cols"><div><h4>我們做的事</h4><ul><li>2 分鐘演出準備度診斷，看出還缺什麼</li><li>30 分鐘需求訪談：上一場最頭痛的是哪件事</li><li>整理場館資料與使用規範</li><li>記下上一場的基準數字（CUE 數、臨時變更次數），之後用來對照</li></ul></div><div><h4>你會拿到</h4><p>診斷結果與缺口清單、場館資料卡</p><h4>需要你點頭</h4><p>回答訪談、提供上一場的資料</p></div></div></div></article><article class="phase" id="define"><div class="phn">02</div><div class="phb"><h3>定義<span>Define</span></h3><p class="meta"><b>演出前 3 個月</b>・關卡 G1 承諾</p><div class="cols"><div><h4>我們做的事</h4><ul><li>把問題排出優先順序，選出最適合的方案</li><li>寫清楚每份交付物「怎樣算完成」</li><li>定一份責任表：每件事誰執行、誰拍板，只有一個人拍板</li></ul></div><div><h4>你會拿到</h4><p>提案與報價、合約、責任表</p><h4>需要你點頭</h4><p>方案與報價、指定一位單一聯絡人</p></div></div></div></article><article class="phase" id="design"><div class="phn">03</div><div class="phb"><h3>設計<span>Design</span></h3><p class="meta"><b>演出前 2 個月–6 週</b>・關卡 G2 啟動</p><div class="cols"><div><h4>我們做的事</h4><ul><li>建立這場演出唯一的一份製作總表</li><li>編制依實際比例放上舞台平面試放</li><li>座位表、分角色 CUE 表、時段分工表初版</li><li>座位視角：先看每個位置看出去的樣子</li></ul></div><div><h4>你會拿到</h4><p>第一版資訊包</p><h4>需要你點頭</h4><p>確認曲目、編制與儀式需求</p></div></div></div></article><article class="phase" id="prototype"><div class="phn">04</div><div class="phb"><h3>試放與修正<span>Prototype</span></h3><p class="meta"><b>演出前 6 週–2 週</b>・關卡 G3 定稿</p><div class="cols"><div><h4>我們做的事</h4><ul><li>每週整理變更，每次改動都標版本號與日期</li><li>更新後發給受影響的人，每個人回覆確認才算完成</li><li>資訊包定稿</li></ul></div><div><h4>你會拿到</h4><p>定稿資訊包、完整的變更紀錄</p><h4>需要你點頭</h4><p>每一次變更都由聯絡人核准</p></div></div></div></article><article class="phase" id="deliver"><div class="phn">05</div><div class="phb"><h3>執行與結案<span>Deliver</span></h3><p class="meta"><b>彩排 → 演出當天 → 演出後 1 個月</b>・關卡 G4 鎖版・G5 演出・G6 結案</p><div class="cols"><div><h4>我們做的事</h4><ul><li>彩排逐條對 CUE，修正後鎖版</li><li>演出當天舞台監督、撤場確認</li><li>結案對照報告：上一場 vs 這一場</li><li>這一場的座位表與 CUE 表，變成下一場的模板</li></ul></div><div><h4>你會拿到</h4><p>對照報告、下一場可直接用的模板</p><h4>需要你點頭</h4><p>一句話回饋與滿意度</p></div></div></div></article>
+<article class="phase" id="discover"><div class="phn">01</div><div class="phb"><h3>探索</h3><p class="meta"><b>收到詢問 → 演出前 3 個月</b>・關卡 G0 選案</p><div class="cols"><div><h4>我們做的事</h4><ul><li>2 分鐘演出準備度診斷，看出還缺什麼</li><li>30 分鐘需求訪談：上一場最頭痛的是哪件事</li><li>整理場館資料與使用規範</li><li>記下上一場的基準數字（CUE 數、臨時變更次數），之後用來對照</li></ul></div><div><h4>你會拿到</h4><p>診斷結果與缺口清單、場館資料卡</p><h4>需要你點頭</h4><p>回答訪談、提供上一場的資料</p></div></div></div></article><article class="phase" id="define"><div class="phn">02</div><div class="phb"><h3>定義</h3><p class="meta"><b>演出前 3 個月</b>・關卡 G1 承諾</p><div class="cols"><div><h4>我們做的事</h4><ul><li>把問題排出優先順序，選出最適合的方案</li><li>寫清楚每份交付物「怎樣算完成」</li><li>定一份責任表：每件事誰執行、誰拍板，只有一個人拍板</li></ul></div><div><h4>你會拿到</h4><p>提案與報價、合約、責任表</p><h4>需要你點頭</h4><p>方案與報價、指定一位單一聯絡人</p></div></div></div></article><article class="phase" id="design"><div class="phn">03</div><div class="phb"><h3>設計</h3><p class="meta"><b>演出前 2 個月–6 週</b>・關卡 G2 啟動</p><div class="cols"><div><h4>我們做的事</h4><ul><li>建立這場演出唯一的一份製作總表</li><li>編制依實際比例放上舞台平面試放</li><li>座位表、分角色 CUE 表、時段分工表初版</li><li>座位視角：先看每個位置看出去的樣子</li></ul></div><div><h4>你會拿到</h4><p>第一版資訊包</p><h4>需要你點頭</h4><p>確認曲目、編制與儀式需求</p></div></div></div></article><article class="phase" id="prototype"><div class="phn">04</div><div class="phb"><h3>試放與修正</h3><p class="meta"><b>演出前 6 週–2 週</b>・關卡 G3 定稿</p><div class="cols"><div><h4>我們做的事</h4><ul><li>每週整理變更，每次改動都標版本號與日期</li><li>更新後發給受影響的人，每個人回覆確認才算完成</li><li>資訊包定稿</li></ul></div><div><h4>你會拿到</h4><p>定稿資訊包、完整的變更紀錄</p><h4>需要你點頭</h4><p>每一次變更都由聯絡人核准</p></div></div></div></article><article class="phase" id="deliver"><div class="phn">05</div><div class="phb"><h3>執行與結案</h3><p class="meta"><b>彩排 → 演出當天 → 演出後 1 個月</b>・關卡 G4 鎖版・G5 演出・G6 結案</p><div class="cols"><div><h4>我們做的事</h4><ul><li>彩排逐條對 CUE，修正後鎖版</li><li>演出當天舞台監督、撤場確認</li><li>結案對照報告：上一場 vs 這一場</li><li>這一場的座位表與 CUE 表，變成下一場的模板</li></ul></div><div><h4>你會拿到</h4><p>對照報告、下一場可直接用的模板</p><h4>需要你點頭</h4><p>一句話回饋與滿意度</p></div></div></div></article>
 <p class="plannote">基本方案涵蓋第 01–04 階段的資料工作；標準與加值方案包含第 05 階段的彩排與演出當天，加值方案再加上結案報告。詳見<a href="pricing.html">方案與時程</a>。</p>
 </section>
 
@@ -152,7 +147,6 @@ html,body{margin:0}
 </div></section>
 
 <section class="rel band"><div class="inner"><h2>接著你可能想問</h2><a href="pricing.html"><span class="n">06</span><span class="t">要準備多久、花多少錢？</span><span class="ar">→</span></a><a href="about.html"><span class="n">01</span><span class="t">你們是誰？能幫我們的音樂會做什麼？</span><span class="ar">→</span></a></div></section>
-<div class="pixels" data-pixels aria-hidden="true"></div>
 <footer class="foot band"><div class="inner" style="display:contents"><span>流程架構參考設計業的雙鑽石模型，依本公司接案 SOP（G0–G6）改寫</span><span>v0.1 原型</span></div></footer>
 </div>
 <script src="site.js"></script>

@@ -6,32 +6,32 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>時段分工表</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="site.css">
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 .quote{position:relative;padding-block:40px}
-.quote blockquote{margin:0;max-width:22em;font-size:clamp(26px,3.6vw,52px);font-weight:900;line-height:1.35;text-wrap:balance}
+.quote blockquote{margin:0;max-width:22em;font-size:clamp(26px,3.6vw,52px);font-weight:700;line-height:1.35;text-wrap:balance}
 .quote blockquote::before{content:"「";color:var(--pink)}
 .quote blockquote::after{content:"」";color:var(--pink)}
 .quote cite{display:block;margin-top:14px;font-style:normal;font-size:14px;color:#4A4844}
-.quote .flip{margin-top:28px;display:inline-block;font-size:clamp(18px,2vw,26px);font-weight:900;background:var(--cyan);padding:6px 12px}
+.quote .flip{margin-top:28px;display:inline-block;font-size:clamp(18px,2vw,26px);font-weight:700;background:linear-gradient(var(--pink),var(--pink)) no-repeat 0 96%/100% .14em}
 .sec{padding-block:48px 8px}
-.sec h2{margin:0 0 8px;font-size:clamp(26px,3vw,40px);font-weight:900}
+.sec h2{margin:0 0 8px;font-size:clamp(26px,3vw,40px);font-weight:700}
 .sec .sub{margin:0 0 22px;font-size:16px;line-height:1.7;max-width:40em}
 .legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 16px;font-size:13px}
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .legend i{width:14px;height:14px;display:inline-block;border:1px solid var(--ink)}
-.scroll{overflow-x:auto;border:3px solid var(--ink);box-shadow:10px 10px 0 var(--pink);background:#F8F6F2}
+.scroll{overflow-x:auto;border-top:2px solid var(--ink)}
 table{border-collapse:collapse;width:100%;min-width:980px;font-size:14px;line-height:1.5}
 th,td{border:1px solid #E2DFD8;padding:10px;vertical-align:top;text-align:left}
-thead th{background:var(--ink);color:var(--light);font-weight:900;position:sticky;top:0}
+thead th{background:var(--ink);color:var(--light);font-weight:700;position:sticky;top:0}
 thead th button{all:unset;cursor:pointer;display:block;width:100%;min-height:28px}
 thead th button:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
 thead th.on{background:var(--pink);color:var(--ink)}
-tbody th{width:130px;background:#F7F6F3;font-weight:900;white-space:nowrap}
+tbody th{width:130px;background:#F7F6F3;font-weight:700;white-space:nowrap}
 tbody th small{display:block;font-weight:500;color:#4A4844;margin-top:2px}
 .tag{display:inline-block;margin-top:6px;font-size:11px;font-weight:700;padding:1px 6px;border:1px solid var(--ink)}
 .tag.real{background:var(--cyan)}
@@ -44,34 +44,31 @@ td:empty::after{content:"—";color:#D8D4CC}
 .cards{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
 .cards button{min-height:44px;padding:0 10px;border:0;font:inherit;font-size:15px;font-weight:700;cursor:pointer;color:#4A4844;
   background:linear-gradient(var(--pink),var(--pink)) no-repeat 10px 72% / 0 .4em}
-.cards button[aria-pressed="true"]{color:var(--ink);font-weight:900;background-size:calc(100% - 20px) .4em}
+.cards button[aria-pressed="true"]{color:var(--ink);font-weight:700;background-size:calc(100% - 20px) .4em}
 .cards button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
-.card{background:#F8F6F2;border:3px solid var(--ink);box-shadow:10px 10px 0 var(--cyan);padding:24px;max-width:640px}
-.card h3{margin:0 0 4px;font-size:28px;font-weight:900}
+.card{border-top:2px solid var(--ink);padding:24px 0;max-width:640px}
+.card h3{margin:0 0 4px;font-size:28px;font-weight:700}
 .card .meta{margin:0 0 16px;font-size:14px;color:#4A4844}
 .card ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
 .card li{display:flex;gap:16px;padding:12px 0;border-top:1px solid #E2DFD8;font-size:16px;line-height:1.6}
 .card li b{flex:none;width:56px;font-variant-numeric:tabular-nums;color:var(--pink-deep)}
 .card .ok{margin-top:16px;display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700}
 .card .ok input{width:22px;height:22px;accent-color:var(--pink)}
-.rules{display:flex;flex-direction:column;border-top:3px solid var(--ink)}
+.rules{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
 .rules div{display:flex;flex-wrap:wrap;gap:6px 24px;padding:18px 0;border-bottom:1px solid #D8D4CC}
-.rules b{flex:0 0 220px;font-size:19px;font-weight:900}
+.rules b{flex:0 0 220px;font-size:19px;font-weight:700}
 .rules span{flex:1 1 320px;font-size:16px;line-height:1.7;min-width:0}
 </style>
 </head>
 <body>
 <div id="root">
-<div class="ticker" id="ticker"><div class="tk-view"><div class="tk-track"><span class="tk-g"><span class="tk-i">專注過程</span><span class="tk-i">從一張椅子、一個譜架，到演出落幕</span><span class="tk-i">一個窗口，資訊不落差</span><span class="tk-i">每一筆場館資料都有來源</span><span class="tk-i">先試放，再定案</span><span class="tk-i">[聯絡信箱]</span><span class="tk-i">LINE・Instagram：[帳號]</span></span><span class="tk-g" aria-hidden="true"><span class="tk-i">專注過程</span><span class="tk-i">從一張椅子、一個譜架，到演出落幕</span><span class="tk-i">一個窗口，資訊不落差</span><span class="tk-i">每一筆場館資料都有來源</span><span class="tk-i">先試放，再定案</span><span class="tk-i">[聯絡信箱]</span><span class="tk-i">LINE・Instagram：[帳號]</span></span></div></div><button type="button" class="tk-pause" aria-pressed="false" aria-label="暫停字帶">暫停</button></div>
-<header class="top band"><a class="brand" href="index.html">[公司名稱]</a><nav><a class="back" href="index.html">← 問題總覽</a><button type="button" class="toggle" id="toggle" aria-pressed="false">暫停動態</button></nav></header>
+<header class="top band"><a class="brand" href="index.html">[公司名稱]</a><nav><a class="back" href="index.html">← 問題總覽</a></nav></header>
 
 <section class="phero band"><div class="inner">
-<div class="eyebrow set"><b>09</b>時段分工</div>
-<h1 class="ph1 in-l"><span class="hl">工作人員各自負責什麼？</span></h1>
-<p class="lead set" style="animation-delay:300ms">每個時段、每個人，都寫上名字。<b>人越少，越要寫清楚</b>，因為沒有人可以補位。</p>
-</div><div class="ghost" aria-hidden="true">09</div></section>
+<h1 class="ph1"><span class="hl">工作人員各自負責什麼？</span></h1>
+<p class="lead">每個時段、每個人，都寫上名字。<b>人越少，越要寫清楚</b>，因為沒有人可以補位。</p>
+</div></section>
 
-<div class="wavewrap" aria-hidden="true"><svg class="wave" width="2400" height="36"><defs><pattern id="sc" width="48" height="36" patternUnits="userSpaceOnUse"><path d="M0 18 q12 -14 24 0 t24 0" fill="none" stroke="#EC5A9B" stroke-width="4"/></pattern></defs><rect width="2400" height="36" fill="url(#sc)"/></svg></div>
 
 <section class="quote band"><div class="inner">
 <blockquote>不會有工作分配表，因為工作人員比較少，會比較機動。</blockquote>
@@ -114,8 +111,7 @@ td:empty::after{content:"—";color:#D8D4CC}
 <a href="pricing.html"><span class="n">06</span><span class="t">要準備多久、花多少錢？</span><span class="ar">→</span></a>
 </div></section>
 
-<div class="pixels" data-pixels aria-hidden="true"></div>
-<footer class="foot band"><div class="inner" style="display:contents"><span>實際紀錄來自 2026 年 9 月一場東吳松怡廳音樂會的工作群組；其他時段為範例</span><span>v0.3 原型・右上角可暫停動態</span></div></footer>
+<footer class="foot band"><div class="inner" style="display:contents"><span>實際紀錄來自 2026 年 9 月一場東吳松怡廳音樂會的工作群組；其他時段為範例</span><span>v0.3 原型</span></div></footer>
 </div>
 <script src="site.js"></script>
 <script>
@@ -166,6 +162,5 @@ document.getElementById('cards').addEventListener('click',function(e){var b=e.ta
 grid();cards();
 })();
 </script>
-<script>(function(){var t=document.getElementById('ticker');if(!t)return;var b=t.querySelector('.tk-pause');b.addEventListener('click',function(){var p=t.classList.toggle('paused');b.setAttribute('aria-pressed',p);b.textContent=p?'播放':'暫停';});})();</script>
 </body>
 </html>
